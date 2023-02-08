@@ -33,3 +33,7 @@ i was here @ahmedkira.com
 ---
 
 what the dog doin
+
+---
+
+"👋🌎" - dj shrimp
