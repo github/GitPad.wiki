@@ -37,3 +37,7 @@ what the dog doin
 ---
 
 "👋🌎" - dj shrimp
+
+---
+
+might aswell plug my twitter while I’m here 🤷‍♂️ https://twitter.com/subfnbr
